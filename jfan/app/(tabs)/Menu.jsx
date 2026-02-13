@@ -21,7 +21,7 @@ import Octicons from "@expo/vector-icons/Octicons";
 const windowWidth = Dimensions.get("window").width;
 const windowHeight = Dimensions.get("window").height;
 
-export default function App() {
+export default function Menu() {
   return (
     <ScrollView style={styles.mainContainer}>
       <ImageBackground
@@ -133,7 +133,7 @@ export default function App() {
           </View>
         </View>
 
-        <StatusBar style="light" />
+        <StatusBar style="dark" />
       </View>
     </ScrollView>
   );
